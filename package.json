@@ -1,0 +1,16 @@
+{
+  "name": "lokis-skillset",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Loki's Skillset — Interactive Skill Network",
+  "scripts": {
+    "dev": "pnpm --parallel run dev",
+    "dev:server": "pnpm --filter server dev",
+    "dev:client": "pnpm --filter client dev",
+    "build": "pnpm --parallel run build",
+    "lint": "pnpm --parallel run lint"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
